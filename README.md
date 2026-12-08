@@ -14,3 +14,39 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+# Portfolio - Adja Coumba Laye F.
+
+Mein persönliches Portfolio zur Präsentation meiner IT-Projekte, meiner Fähigkeiten und meines Werdegangs.
+
+## Was enthält das Portfolio
+- Präsentation meines Profils
+- Meine Projekte: AscManager, SamaBillet, SamaVoyage1, Goree Express, SamaReservation, Boutique Manager, Klinikverwaltung, Restaurant
+- Meine Technologien: PHP, MySQL, HTML / CSS / JavaScript, React, Node.js
+- Mein Kontakt: GitHub - github.com/adjacoumbalayef
+
+## Verwendete Technologien
+- HTML / CSS / JavaScript
+- React
+
+Entwickelt von Adja Coumba Laye Fall.
+
+---
+
+## Version Française
+
+# Portfolio - Adja Coumba Laye F.
+
+Mon portfolio personnel pour présenter mes projets informatiques, mes compétences et mon parcours.
+
+## Ce que contient le portfolio
+- Présentation de mon profil
+- Mes projets : AscManager, SamaBillet, SamaVoyage1, Gorée Express, SamaReservation, Boutique Manager, Gestion de Clinique, Restaurant
+- Mes technologies : PHP, MySQL, HTML / CSS / JavaScript, React, Node.js
+- Mon contact : GitHub - github.com/adjacoumbalayef
+
+## Technologies utilisées
+- HTML / CSS / JavaScript
+- React
+
+Développé par Adja Coumba Laye Fall.
