@@ -2,6 +2,16 @@
 
 Mein persönliches Portfolio zur Präsentation meiner IT-Projekte, meiner Fähigkeiten und meines Werdegangs.
 
+# Blick
+<img width="1293" height="632" alt="p1" src="https://github.com/user-attachments/assets/f7de6d3f-7636-4d82-a466-3b49ac79af55" />
+<img width="1169" height="591" alt="p2" src="https://github.com/user-attachments/assets/8967bfa2-ce68-49d4-aa0b-c93557e78cae" />
+<img width="1145" height="627" alt="p3" src="https://github.com/user-attachments/assets/94a8b063-7059-49f7-af55-af365fe7e37d" />
+<img width="1120" height="665" alt="p4" src="https://github.com/user-attachments/assets/4e467c29-cf21-4fbe-ba0b-93ca70c5d27c" />
+
+
+
+
+
 ## Was enthält das Portfolio
 - Präsentation meines Profils
 - Meine Projekte: AscManager, SamaBillet, SamaVoyage1, Goree Express, SamaReservation, Boutique Manager, Klinikverwaltung, Restaurant
